@@ -1,0 +1,21 @@
+Explanation of Website 2:
+
+HTML Form: This form collects the user's name, age, and favorite color.
+
+JavaScript Functionality: When the "Submit" button is clicked, the submitForm() function is called. It gathers the input values and dynamically updates the page with the information entered by the user.
+
+Key Concepts:
+
+Form Handling: In both websites, JavaScript is used to handle form submissions without page reloads.
+
+DOM Manipulation: JavaScript interacts with the DOM to dynamically change the content on the page (such as displaying results or updating styles).
+
+Basic Validation: Each form includes simple validation checks, such as ensuring that all fields are filled out or that numbers are valid.
+
+Next Steps:
+
+To host these websites, simply save the HTML code for each site into separate .html files (e.g., calculator.html and info-form.html), and open them in a browser.
+
+If you want to host them on the web, you can upload these HTML files to any web hosting service, like GitHub Pages, Netlify, or your own server.
+
+Let me know if you'd like help with hosting them or need further explanations on any part of the code!
